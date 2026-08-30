@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tauri App</title>
+    <script type="module" src="/main.js" defer></script>
+  </head>
+
+  <body>
+    <div id="custom-titlebar" data-tauri-drag-region>
+      <div class="controls">
+        <button id="titlebar-minimize" title="minimize">&#x2013;</button>
+        <button id="titlebar-maximize" title="maximize">&#x25a1;</button>
+        <button id="titlebar-close" title="close">&#x2715;</button>
+      </div>
+    </div>
+    <video id="camera-feed" autoplay playsinline muted></video>
+    <p id="camera-error"></p>
+  </body>
+</html>
