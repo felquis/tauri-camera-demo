@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./src-tauri/icons/icon.png" alt="App icon" width="128" height="128" />
+</p>
+
 # Tauri Camera Demo
 
 A minimal desktop app that requests access to the computer's camera and renders
