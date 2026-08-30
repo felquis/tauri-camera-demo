@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./src-tauri/icons/icon.png" alt="App icon" width="128" height="128" />
-</p>
+<img src="./src-tauri/icons/icon.png" alt="App icon" width="128" height="128" />
 
 # Tauri Camera Demo
 
